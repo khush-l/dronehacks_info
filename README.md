@@ -19,4 +19,6 @@ The organizing team prepared a common hardware platform so competitors could foc
 ## Demo
 [Watch the drone demo](assets/vid.mp4)
 
+The [DroneHacks Connect portal](https://dronehacks.groups.stanford.edu/connect/challenge) has more hardware details, challenge documentation, and videos. Those materials require a DroneHacks Connect login.
+
 [DroneHacks team and roles](https://dronehacks.groups.stanford.edu/teams) · [Event overview](https://dronehacks.groups.stanford.edu/)
