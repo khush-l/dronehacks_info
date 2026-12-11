@@ -1,4 +1,4 @@
-# Stanford DroneHacks 2026 — drone build and testing
+# Stanford DroneHacks 2026 build and testing
 
 I was Operations Lead for Stanford DroneHacks and helped design, build, and test the competition drone. I ran ROS 2 and SLAM on its Jetson Orin Nano and helped competitors debug their setups during the event.
 
@@ -16,9 +16,7 @@ The organizing team prepared a common hardware platform so competitors could foc
 - Ran and tested the ROS 2 and SLAM setup on the onboard Jetson.
 - Helped competitors troubleshoot their setups during the event.
 
-<!-- To add a video, paste these two lines below this comment and replace VIDEO_URL:
 ## Demo
-[Watch the drone test](VIDEO_URL)
--->
+[Watch the drone demo](assets/vid.mp4)
 
 [DroneHacks team and roles](https://dronehacks.groups.stanford.edu/teams) · [Event overview](https://dronehacks.groups.stanford.edu/)
